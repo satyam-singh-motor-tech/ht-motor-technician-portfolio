@@ -1,9 +1,28 @@
 SATYAM SINGH
+CONTACT INFORMATION
 
+📍 Location: Al Jubail, Saudi Arabia
+
+📧 Email: singhsatyam2466@gmail.com
+
+💼 Current Company: Alfanar Technical Service
+
+📅 Joining Date: 09 August 2025
 HT MOTOR REWINDING & COIL MANUFACTURING TECHNICIAN
 
 Professional Portfolio | India & Saudi Arabia
+Satyam Singh
 
+HT Motor Rewinding & Coil Manufacturing Technician
+
+Professional Portfolio | India & Saudi Arabia
+
+HT Motor Rewinding | HT Motor Fitting & Maintenance | HT Coil Manufacturing | Motor Assembly | Preventive & Breakdown Maintenance | IR & PI Testing
+
+Current Company: Alfanar Technical Service
+Location: Al Jubail, Saudi Arabia
+Joining Date: 09 August 2025
+Total Experience: 5+ Years
 PROFESSIONAL SUMMARY
 
 HT Motor & Coil Manufacturing Technician with 5+ years of industrial experience in India and Saudi Arabia. Experienced in HT motor rewinding, motor fitting, dismantling, assembly, maintenance and HT coil manufacturing.
