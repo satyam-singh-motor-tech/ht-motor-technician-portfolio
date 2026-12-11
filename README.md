@@ -1,7 +1,7 @@
 SATYAM SINGH
 CONTACT INFORMATION
 
-📍 Location: Al Jubail, Saudi Arabia
+📍 Location: Al Jubail, (Saudi Arabia)
 
 📧 Email: singhsatyam2466@gmail.com
 
