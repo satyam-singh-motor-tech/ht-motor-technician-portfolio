@@ -5,7 +5,7 @@ CONTACT INFORMATION
 
 📧 Email: singhsatyam2466@gmail.com
 
-💼 Current Company: Alfanar Technical Service
+💼 Current Company: Alfanar. Technical Service
 
 📅 Joining Date: 09 August 2025
 HT MOTOR REWINDING & COIL MANUFACTURING TECHNICIAN
